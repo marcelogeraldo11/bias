@@ -1,0 +1,42 @@
+---
+import Container from "../shared/Container.astro";
+import Title from "../shared/Title.astro";
+import Paragraph from "../shared/Paragraph.astro";
+import Info from "../cards/Info.astro";
+---
+
+<section id="proyectos">
+  <Container className="space-y-10 md:space-y-12">
+    <div class="text-center max-w-3xl mx-auto space-y-4">
+      <Title>
+        Proyectos
+      </Title>
+      <Paragraph>
+        Trabajos realizados en seguridad, levantamientos, inspecciones térmicas y apoyo topográfico.
+      </Paragraph>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+      <Info title="Vigilancia perimetral" description="Monitoreo de zonas críticas con drones y cámaras de alta resolución.">
+        <span slot="icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-5 h-5">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M2 12s3-6 10-6 10 6 10 6-3 6-10 6-10-6-10-6Zm10-3a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z"/>
+          </svg>
+        </span>
+      </Info>
+      <Info title="Levantamiento topográfico" description="Generación de ortofotos y modelos 3D con RTK.">
+        <span slot="icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-5 h-5">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 4.5h16.5v6.75H3.75V4.5Zm0 8.25h10.5V19.5H3.75V12.75Z"/>
+          </svg>
+        </span>
+      </Info>
+      <Info title="Inspección térmica industrial" description="Detección de puntos de calor y fallas en equipos.">
+        <span slot="icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-5 h-5">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 2.25c2.25 3.75 6 5.25 6 9A6 6 0 1 1 6 11.25c0-3.75 3.75-5.25 6-9Z"/>
+          </svg>
+        </span>
+      </Info>
+    </div>
+  </Container>
+</section>

@@ -1,0 +1,42 @@
+---
+import Container from "../shared/Container.astro";
+import Title from "../shared/Title.astro";
+import Paragraph from "../shared/Paragraph.astro";
+import Info from "../cards/Info.astro";
+---
+
+<section id="capacitaciones">
+  <Container className="space-y-10 md:space-y-12">
+    <div class="text-center max-w-3xl mx-auto space-y-4">
+      <Title>
+        Capacitaciones
+      </Title>
+      <Paragraph>
+        Realizadas por instructores acreditados. Programas enfocados en operación de RPA, fotogrametría y termografía.
+      </Paragraph>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+      <Info title="Operador RPA (DGAC)" description="Formación para operación segura y normativa de drones.">
+        <span slot="icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-5 h-5">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M11.7 2.1a1 1 0 0 1 .6 0l8 3a1 1 0 0 1 .7.95V15a1 1 0 0 1-.6.9l-8 3a1 1 0 0 1-.8 0l-8-3a1 1 0 0 1-.6-.9V6.05a1 1 0 0 1 .7-.95l8-3Z"/>
+          </svg>
+        </span>
+      </Info>
+      <Info title="Fotogrametría aplicada" description="Planificación de vuelos, captura y procesamiento de datos.">
+        <span slot="icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-5 h-5">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 6.75A2.25 2.25 0 0 1 5.25 4.5h13.5A2.25 2.25 0 0 1 21 6.75V17.25A2.25 2.25 0 0 1 18.75 19.5H5.25A2.25 2.25 0 0 1 3 17.25V6.75Z"/>
+          </svg>
+        </span>
+      </Info>
+      <Info title="Inspección térmica" description="Uso de cámaras infrarrojas y análisis de anomalías.">
+        <span slot="icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-5 h-5">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v3m0 12v3m9-9h-3M6 12H3m14.95 5.657-2.121-2.121M7.172 7.172 5.05 5.05m12.728 0-2.121 2.121M7.172 16.828 5.05 18.95"/>
+          </svg>
+        </span>
+      </Info>
+    </div>
+  </Container>
+</section>

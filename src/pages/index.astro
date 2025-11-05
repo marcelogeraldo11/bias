@@ -6,16 +6,24 @@ import Services from '../components/sections/Services.astro';
 import AboutUs from '../components/sections/AboutUs.astro';
 import Features from '../components/sections/Features.astro';
 import CTA from '../components/sections/CTA.astro';
-import Brands from '../components/sections/Brands.astro';
+import Capacitaciones from '../components/sections/Capacitaciones.astro';
+import Proyectos from '../components/sections/Proyectos.astro';
+import Contacto from '../components/sections/Contacto.astro';
+// import Brands from '../components/sections/Brands.astro';
+import Clientes from '../components/sections/Clientes.astro';
 ---
 
-<Layout title="Welcome to AgenceX">
-	<main class="flex flex-col gap-y-20 md:gap-y-32 overflow-hidden">
-		<Hero/>
-		<Brands/>
+<Layout title="BIAS Aéreo">
+    <main class="flex flex-col gap-y-20 md:gap-y-32 overflow-hidden">
+        <Hero/>
+		{/* Brands ocultado para mantener una sola página enfocada en BIAS */}
 		<Services/>
 		<AboutUs/>
 		<Features/>
-		<CTA/>
-	</main>
+        <Capacitaciones/>
+        <Proyectos/>
+        <Clientes/>
+        <CTA/>
+        <Contacto/>
+    </main>
 </Layout>
